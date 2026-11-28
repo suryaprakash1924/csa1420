@@ -1,0 +1,3 @@
+Compiler design is fun.
+The compiler converts source code.
+A compiler has a lexer, a parser and a code generator.
